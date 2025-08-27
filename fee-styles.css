@@ -1,0 +1,488 @@
+/* Common Gradient Heading Styles */
+.gradient-heading {
+    position: relative;
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--primary-teal), var(--primary-orange), var(--secondary-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.01em;
+}
+
+.gradient-heading::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-teal), transparent);
+    border-radius: 2px;
+}
+
+/* Fee Details */
+.fee-details {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: var(--bg-card);
+    margin-bottom: 1.5rem;
+}
+
+.semester-info {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary-teal), var(--dark-teal));
+    margin-bottom: 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.semester-info::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1));
+    pointer-events: none;
+}
+
+.semester-info h3 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #ffffff, #e0e7ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.installment-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.installment-details .label {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+.installment-details .amount {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.fee-breakdown {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.fee-breakdown h4 {
+    font-size: 1.25rem;
+    background: linear-gradient(135deg, var(--primary-teal), var(--secondary-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.25rem;
+    display: inline-block;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.fee-breakdown h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--secondary-green), transparent);
+    border-radius: 1px;
+}
+
+.breakdown-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.breakdown-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.breakdown-item:last-child {
+    border-bottom: none;
+}
+
+.item-name {
+    color: var(--text-secondary);
+}
+
+.item-amount {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.breakdown-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+    margin-top: 0.5rem;
+    border-top: 2px solid rgba(255, 255, 255, 0.1);
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.payment-schedule {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.payment-schedule h4 {
+    font-size: 1.25rem;
+    background: linear-gradient(135deg, var(--primary-orange), var(--light-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.25rem;
+    display: inline-block;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.payment-schedule h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary-orange), transparent);
+    border-radius: 1px;
+}
+
+.due-dates {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.due-dates p {
+    color: var(--text-secondary);
+}
+
+.due-dates p strong {
+    color: var(--text-primary);
+    margin-right: 0.5rem;
+}
+
+.note {
+    font-size: 0.9rem;
+    color: var(--accent-warning) !important;
+    margin-top: 0.5rem;
+}
+
+/* Fee Summary in Main Card */
+.fee-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 8px;
+}
+
+.fee-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+.fee-item .label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.fee-item .amount {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.fee-item .amount.success {
+    color: var(--accent-success);
+}
+
+.fee-item .amount.warning {
+    color: var(--accent-warning);
+}
+
+/* Payment Method Selection */
+.payment-methods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.payment-method-option {
+    position: relative;
+    padding: 1.5rem;
+    background: var(--bg-card);
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.payment-method-option:hover {
+    background: var(--bg-card-hover);
+    transform: translateY(-2px);
+}
+
+.payment-method-option i {
+    font-size: 2rem;
+    color: var(--primary-orange);
+    margin-bottom: 1rem;
+}
+
+.payment-method-option h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.payment-method-option p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.recommended-badge {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    background: var(--status-success-bg);
+    color: var(--status-success-text);
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.payment-note {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: var(--status-warning-bg);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.payment-note i {
+    color: var(--accent-warning);
+}
+
+/* Receipt Number in Payment History */
+.receipt-no {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+/* Card Headings */
+.current-plan h4 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--primary-teal), var(--primary-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.01em;
+}
+
+.payment-info h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--primary-teal), var(--secondary-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.history-item h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--primary-teal), var(--primary-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Progress Bar Animation */
+.progress {
+    transition: width 1s ease-in-out;
+    animation: progressPulse 2s infinite;
+}
+
+@keyframes progressPulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.8; }
+    100% { opacity: 1; }
+}
+
+/* Full Payment History Modal */
+.payment-history-full {
+    max-width: 800px !important;
+}
+
+.payment-history-full .modal-header h2 {
+    font-size: 1.75rem;
+    background: linear-gradient(135deg, var(--primary-teal), var(--primary-orange), var(--secondary-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.75rem;
+}
+
+.payment-history-full .modal-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-teal), var(--primary-orange), transparent);
+    border-radius: 2px;
+}
+
+.history-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: var(--bg-card);
+    border-radius: 12px;
+    margin: 1rem 0 2rem;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.summary-item .label {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.summary-item .amount {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.summary-item .amount.warning {
+    color: var(--accent-warning);
+}
+
+.payment-history-list {
+    max-height: 60vh;
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+.payment-history-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.payment-history-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+}
+
+.payment-history-list::-webkit-scrollbar-thumb {
+    background: var(--gradient-primary);
+    border-radius: 4px;
+}
+
+.payment-month {
+    margin-bottom: 2rem;
+}
+
+.payment-month h3 {
+    font-size: 1.25rem;
+    background: linear-gradient(135deg, var(--primary-teal), var(--primary-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid;
+    border-image: linear-gradient(90deg, var(--primary-teal), var(--primary-orange)) 1;
+    display: inline-block;
+}
+
+.payment-month .history-item {
+    margin-bottom: 1rem;
+}
+
+.payment-month .history-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Animation for payment items */
+.payment-month .history-item {
+    animation: slideIn 0.3s ease-out;
+    animation-fill-mode: both;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Stagger animation for multiple items */
+.payment-month .history-item:nth-child(1) { animation-delay: 0.1s; }
+.payment-month .history-item:nth-child(2) { animation-delay: 0.2s; }
+.payment-month .history-item:nth-child(3) { animation-delay: 0.3s; }
+.payment-month .history-item:nth-child(4) { animation-delay: 0.4s; }
+.payment-month .history-item:nth-child(5) { animation-delay: 0.5s; }
